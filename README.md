@@ -1,2 +1,2 @@
 # Excel_Project_Data Analytics
-My project demonstrating my Excek skills
+My project demonstrating my Excel skills
